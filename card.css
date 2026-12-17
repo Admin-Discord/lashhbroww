@@ -58,3 +58,15 @@ figure img{border-radius:100px 100px 5px 5px}
 main{width:89%}
 .portrait:before{inset:-18%}
 }
+.learn{display:flex;justify-content:space-between;align-items:center;width:100%;max-width:390px;border:1px solid #aa7768;border-radius:35px;padding:13px 20px;margin-top:10px;text-decoration:none;font-size:15px}
+.learn:hover{background:#f2e4da}
+.intro p{margin:0 auto 20px;font-size:21px}
+.course p{max-width:60ch;line-height:1.6}
+.course h1{font-size:clamp(42px,8vw,72px)}
+.course h2{font-size:clamp(27px,5vw,36px);margin-top:22px}
+.course h3{font:normal 25px Georgia;margin:9px 0}
+.course section{border-bottom:1px solid #d5beb1;margin:24px 0;padding-bottom:8px}
+.course small{color:#793d49}
+.looks{display:flex;gap:8px;margin:36px 0}
+.looks img{width:calc((100% - 16px)/3);aspect-ratio:4/5;border-radius:100px 100px 6px 6px}
+@media(max-width:450px){.wide{display:none}.intro p{font-size:clamp(18px,5vw,21px);max-width:320px;text-wrap:balance}.learn{font-size:14px;padding:12px 15px}header:not(.top){letter-spacing:0;font-size:9px}header:not(.top) a:last-child{padding:8px}.portrait{width:min(65vw,30svh,270px)}}
